@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { ImageResponse } from "next/og";
 import { site } from "@/lib/site";
 import { STOPS } from "@/lib/palette";
