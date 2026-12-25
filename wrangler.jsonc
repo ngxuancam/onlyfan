@@ -5,6 +5,8 @@
   "compatibility_date": "2026-11-05",
   "workers_dev": true,
   "preview_urls": true,
+  // Cloudflare creates the DNS record and certificate for this on deploy
+  "routes": [{ "pattern": "onlyfan.nguyenxuancam.com", "custom_domain": true }],
   "assets": {
     "directory": "./out",
     "html_handling": "auto-trailing-slash",
