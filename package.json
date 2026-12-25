@@ -5,7 +5,7 @@
   "description": "OnlyFan — a real-time 3D wind simulator: a stand fan, a GPU-rendered stable-fluids solver, streamlines and pressure heat maps around a car, a house and a tree.",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint"
   },
